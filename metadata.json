@@ -1,0 +1,6 @@
+{
+  "name": "BioBeans",
+  "description": "Interactive 3D Biology Universe for Class 9-10 students with smart textbook hub, 3D atlas, virtual wet-labs, BeanAI tutor, SRS memory engine, exam war-room, and offline-first study tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
